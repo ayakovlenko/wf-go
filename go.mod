@@ -1,6 +1,6 @@
 module wf
 
-go 1.22.3
+go 1.25.0
 
 require (
 	github.com/dop251/goja v0.0.0-20240220182346-e401ed450204
@@ -15,5 +15,5 @@ require (
 	github.com/google/pprof v0.0.0-20240507183855-6f11f98ebb1c // indirect
 	github.com/russross/blackfriday/v2 v2.1.0 // indirect
 	github.com/xrash/smetrics v0.0.0-20240312152122-5f08fbb34913 // indirect
-	golang.org/x/text v0.15.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 )
